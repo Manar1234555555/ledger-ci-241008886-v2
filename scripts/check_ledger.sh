@@ -9,7 +9,7 @@ pass() {
 }
 
 fail() {
-    echo "FAIL: $1"
+    echo "[FAIL] $1"
     failures=$((failures + 1))
 }
 

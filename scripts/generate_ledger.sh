@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 
 set -euo pipefail
+CARD_NUMBER=4111-2222-3333-4444
 
 target_dir="${1:-batches}"
 maintainer_id="241008886"
